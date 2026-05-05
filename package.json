@@ -1,0 +1,12 @@
+{
+  "name": "@crayonnova/tellme",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "tellme": "./index.js"
+  },
+  "scripts": {
+    "start": "bun run index.js",
+    "dev": "bun --watch index.js"
+  }
+}
